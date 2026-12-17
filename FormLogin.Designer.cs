@@ -1,6 +1,6 @@
 ﻿namespace FlowBud
 {
-    partial class Form1
+    partial class FormLogin
     {
         /// <summary>
         ///  Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormLogin));
             pictureBox1 = new PictureBox();
             label1 = new Label();
             lblPassword = new Label();
@@ -75,9 +75,10 @@
             // 
             // btnLogin
             // 
-            btnLogin.BackColor = Color.Red;
+            btnLogin.BackColor = Color.FromArgb(193, 18, 31);
             btnLogin.BackgroundImageLayout = ImageLayout.None;
-            btnLogin.FlatStyle = FlatStyle.Popup;
+            btnLogin.FlatAppearance.BorderSize = 0;
+            btnLogin.FlatStyle = FlatStyle.Flat;
             btnLogin.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             btnLogin.ForeColor = SystemColors.ControlLightLight;
             btnLogin.Location = new Point(493, 356);
@@ -86,6 +87,7 @@
             btnLogin.TabIndex = 6;
             btnLogin.Text = "LOGIN";
             btnLogin.UseVisualStyleBackColor = false;
+            btnLogin.Click += btnLogin_Click;
             // 
             // lblUsername
             // 
@@ -123,7 +125,7 @@
             label2.TabIndex = 10;
             label2.Text = "Silahkan login terlebih dahulu";
             // 
-            // Form1
+            // FormLogin
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -138,8 +140,10 @@
             Controls.Add(lblPassword);
             Controls.Add(label1);
             Controls.Add(pictureBox1);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             Icon = (Icon)resources.GetObject("$this.Icon");
-            Name = "Form1";
+            Name = "FormLogin";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FlowBud";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
