@@ -1,0 +1,9 @@
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.csproj.AssemblyReference.cache
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.Form1.resources
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.Properties.Resources.resources
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.csproj.GenerateResource.cache
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.AssemblyInfoInputs.cache
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.AssemblyInfo.cs
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.csproj.CoreCompileInputs.cache
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.sourcelink.json

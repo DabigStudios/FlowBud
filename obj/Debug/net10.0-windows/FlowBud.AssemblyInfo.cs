@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlowBud")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35def48b64f52d9184048f0b363089899823ba4d")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlowBud")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlowBud")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
