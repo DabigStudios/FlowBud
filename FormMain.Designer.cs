@@ -28,123 +28,161 @@
         /// </summary>
         private void InitializeComponent()
         {
-            panel1 = new Panel();
-            panel2 = new Panel();
-            panel3 = new Panel();
-            btnDashboard = new Button();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
+            pnlSidebar = new Panel();
+            lblSelamat = new Label();
+            lblGreet = new Label();
+            btnLogout = new Button();
             btnManage = new Button();
-            lblGreetUser = new Label();
-            lblInfo = new Label();
-            panel1.SuspendLayout();
-            panel2.SuspendLayout();
+            btnDashboard = new Button();
+            pnlHeader = new Panel();
+            lblTitle = new Label();
+            pnlContent = new Panel();
+            pnlSidebar.SuspendLayout();
+            pnlHeader.SuspendLayout();
             SuspendLayout();
             // 
-            // panel1
+            // pnlSidebar
             // 
-            panel1.BackColor = Color.FromArgb(40, 54, 24);
-            panel1.Controls.Add(lblGreetUser);
-            panel1.Controls.Add(btnManage);
-            panel1.Controls.Add(btnDashboard);
-            panel1.Dock = DockStyle.Left;
-            panel1.Location = new Point(0, 0);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(200, 450);
-            panel1.TabIndex = 0;
+            pnlSidebar.BackColor = Color.FromArgb(40, 54, 24);
+            pnlSidebar.Controls.Add(lblSelamat);
+            pnlSidebar.Controls.Add(lblGreet);
+            pnlSidebar.Controls.Add(btnLogout);
+            pnlSidebar.Controls.Add(btnManage);
+            pnlSidebar.Controls.Add(btnDashboard);
+            pnlSidebar.Dock = DockStyle.Left;
+            pnlSidebar.Location = new Point(0, 0);
+            pnlSidebar.Name = "pnlSidebar";
+            pnlSidebar.Size = new Size(200, 450);
+            pnlSidebar.TabIndex = 0;
             // 
-            // panel2
+            // lblSelamat
             // 
-            panel2.BackColor = Color.FromArgb(188, 108, 37);
-            panel2.Controls.Add(lblInfo);
-            panel2.Dock = DockStyle.Top;
-            panel2.Location = new Point(200, 0);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(600, 80);
-            panel2.TabIndex = 1;
+            lblSelamat.AutoSize = true;
+            lblSelamat.Font = new Font("Segoe UI", 9F);
+            lblSelamat.ForeColor = SystemColors.ControlLightLight;
+            lblSelamat.Location = new Point(73, 105);
+            lblSelamat.Name = "lblSelamat";
+            lblSelamat.Size = new Size(58, 15);
+            lblSelamat.TabIndex = 5;
+            lblSelamat.Text = "GreetUser";
+            lblSelamat.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // panel3
+            // lblGreet
             // 
-            panel3.BackColor = SystemColors.ControlLightLight;
-            panel3.Dock = DockStyle.Fill;
-            panel3.Location = new Point(200, 80);
-            panel3.Name = "panel3";
-            panel3.Size = new Size(600, 370);
-            panel3.TabIndex = 2;
+            lblGreet.AutoSize = true;
+            lblGreet.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblGreet.ForeColor = SystemColors.ControlLightLight;
+            lblGreet.Location = new Point(25, 80);
+            lblGreet.Name = "lblGreet";
+            lblGreet.Size = new Size(152, 25);
+            lblGreet.TabIndex = 4;
+            lblGreet.Text = "Selamat Datang";
             // 
-            // btnDashboard
+            // btnLogout
             // 
-            btnDashboard.BackColor = Color.FromArgb(254, 250, 224);
-            btnDashboard.FlatStyle = FlatStyle.Flat;
-            btnDashboard.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            btnDashboard.ForeColor = Color.FromArgb(64, 54, 24);
-            btnDashboard.Location = new Point(40, 130);
-            btnDashboard.Name = "btnDashboard";
-            btnDashboard.Size = new Size(125, 30);
-            btnDashboard.TabIndex = 0;
-            btnDashboard.Text = "DASHBOARD";
-            btnDashboard.UseVisualStyleBackColor = false;
+            btnLogout.BackColor = Color.FromArgb(193, 18, 31);
+            btnLogout.FlatAppearance.BorderSize = 0;
+            btnLogout.FlatStyle = FlatStyle.Flat;
+            btnLogout.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnLogout.ForeColor = SystemColors.ControlLightLight;
+            btnLogout.Location = new Point(65, 395);
+            btnLogout.Name = "btnLogout";
+            btnLogout.Size = new Size(80, 25);
+            btnLogout.TabIndex = 2;
+            btnLogout.Text = "LOGOUT";
+            btnLogout.TextAlign = ContentAlignment.TopCenter;
+            btnLogout.UseVisualStyleBackColor = false;
+            btnLogout.Click += btnLogout_Click;
             // 
             // btnManage
             // 
             btnManage.BackColor = Color.FromArgb(254, 250, 224);
             btnManage.FlatStyle = FlatStyle.Flat;
             btnManage.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            btnManage.ForeColor = Color.FromArgb(64, 54, 24);
-            btnManage.Location = new Point(40, 180);
+            btnManage.ForeColor = SystemColors.ControlLightLight;
+            btnManage.Location = new Point(40, 220);
             btnManage.Name = "btnManage";
             btnManage.Size = new Size(125, 30);
             btnManage.TabIndex = 1;
             btnManage.Text = "MANAGE";
             btnManage.TextAlign = ContentAlignment.TopCenter;
             btnManage.UseVisualStyleBackColor = false;
+            btnManage.Click += btnManage_Click;
             // 
-            // lblGreetUser
+            // btnDashboard
             // 
-            lblGreetUser.AutoSize = true;
-            lblGreetUser.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            lblGreetUser.ForeColor = Color.FromArgb(254, 250, 224);
-            lblGreetUser.Location = new Point(12, 80);
-            lblGreetUser.Name = "lblGreetUser";
-            lblGreetUser.Size = new Size(51, 21);
-            lblGreetUser.TabIndex = 0;
-            lblGreetUser.Text = "Greet";
+            btnDashboard.BackColor = Color.FromArgb(254, 250, 224);
+            btnDashboard.FlatStyle = FlatStyle.Flat;
+            btnDashboard.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnDashboard.ForeColor = SystemColors.ControlLightLight;
+            btnDashboard.Location = new Point(40, 170);
+            btnDashboard.Name = "btnDashboard";
+            btnDashboard.Size = new Size(125, 30);
+            btnDashboard.TabIndex = 0;
+            btnDashboard.Text = "DASHBOARD";
+            btnDashboard.UseVisualStyleBackColor = false;
+            btnDashboard.Click += btnDashboard_Click;
             // 
-            // lblInfo
+            // pnlHeader
             // 
-            lblInfo.AutoSize = true;
-            lblInfo.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
-            lblInfo.ForeColor = Color.FromArgb(254, 250, 224);
-            lblInfo.Location = new Point(6, 45);
-            lblInfo.Name = "lblInfo";
-            lblInfo.Size = new Size(49, 25);
-            lblInfo.TabIndex = 2;
-            lblInfo.Text = "Info";
+            pnlHeader.BackColor = Color.FromArgb(188, 108, 37);
+            pnlHeader.Controls.Add(lblTitle);
+            pnlHeader.Dock = DockStyle.Top;
+            pnlHeader.Location = new Point(200, 0);
+            pnlHeader.Name = "pnlHeader";
+            pnlHeader.Size = new Size(600, 80);
+            pnlHeader.TabIndex = 1;
+            // 
+            // lblTitle
+            // 
+            lblTitle.AutoSize = true;
+            lblTitle.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblTitle.ForeColor = SystemColors.ControlLightLight;
+            lblTitle.Location = new Point(6, 29);
+            lblTitle.Name = "lblTitle";
+            lblTitle.Size = new Size(50, 25);
+            lblTitle.TabIndex = 3;
+            lblTitle.Text = "Title";
+            // 
+            // pnlContent
+            // 
+            pnlContent.Dock = DockStyle.Fill;
+            pnlContent.Location = new Point(200, 80);
+            pnlContent.Name = "pnlContent";
+            pnlContent.Size = new Size(600, 370);
+            pnlContent.TabIndex = 2;
             // 
             // FormMain
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(panel3);
-            Controls.Add(panel2);
-            Controls.Add(panel1);
+            Controls.Add(pnlContent);
+            Controls.Add(pnlHeader);
+            Controls.Add(pnlSidebar);
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FormMain";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FlowBud";
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
-            panel2.ResumeLayout(false);
-            panel2.PerformLayout();
+            pnlSidebar.ResumeLayout(false);
+            pnlSidebar.PerformLayout();
+            pnlHeader.ResumeLayout(false);
+            pnlHeader.PerformLayout();
             ResumeLayout(false);
         }
 
         #endregion
 
-        private Panel panel1;
-        private Panel panel2;
-        private Panel panel3;
+        private Panel pnlSidebar;
         private Button btnDashboard;
         private Button btnManage;
-        private Label lblGreetUser;
-        private Label lblInfo;
+        private Label lblSelamat;
+        private Panel pnlHeader;
+        private Panel pnlContent;
+        private Label lblTitle;
+        private Button btnLogout;
+        private Label lblGreet;
     }
 }

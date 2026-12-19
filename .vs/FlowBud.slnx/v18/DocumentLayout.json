@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\DF\\source\\repos\\FlowBud\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|c:\\users\\df\\source\\repos\\flowbud\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|solutionrelative:formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|c:\\users\\df\\source\\repos\\flowbud\\usercontrols\\ucdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|solutionrelative:usercontrols\\ucdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|c:\\users\\df\\source\\repos\\flowbud\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|solutionrelative:formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|c:\\users\\df\\source\\repos\\flowbud\\usercontrols\\ucdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|solutionrelative:usercontrols\\ucdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|c:\\users\\df\\source\\repos\\flowbud\\usercontrols\\ucmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|solutionrelative:usercontrols\\ucmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|C:\\Users\\DF\\source\\repos\\FlowBud\\usercontrols\\ucmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|solutionrelative:usercontrols\\ucmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{39565717-4B37-61BE-8914-69E882865FA5}|FlowBud.csproj|c:\\users\\df\\source\\repos\\flowbud\\helpers\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,47 +34,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Db.cs",
               "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\Helpers\\Db.cs",
               "RelativeDocumentMoniker": "Helpers\\Db.cs",
               "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\Helpers\\Db.cs",
               "RelativeToolTip": "Helpers\\Db.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAA0wC8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAnwCwAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T14:57:36.812Z",
+              "WhenOpened": "2026-12-18T14:56:47.147Z",
               "IsPinned": true,
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Session.cs",
               "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\Helpers\\Session.cs",
               "RelativeDocumentMoniker": "Helpers\\Session.cs",
               "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\Helpers\\Session.cs",
               "RelativeToolTip": "Helpers\\Session.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T15:12:07.315Z",
               "IsPinned": true,
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FormMain.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\FormMain.cs",
-              "RelativeDocumentMoniker": "FormMain.cs",
-              "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\FormMain.cs [Design]",
-              "RelativeToolTip": "FormMain.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T16:40:41.59Z",
-              "EditorCaption": " [Design]",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -75,16 +72,56 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FormMain.cs",
-              "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\FormMain.cs",
-              "RelativeDocumentMoniker": "FormMain.cs",
-              "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\FormMain.cs",
-              "RelativeToolTip": "FormMain.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "UcManage.cs",
+              "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcManage.cs",
+              "RelativeDocumentMoniker": "UserControls\\UcManage.cs",
+              "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcManage.cs",
+              "RelativeToolTip": "UserControls\\UcManage.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA3wB0AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T16:22:19.513Z",
+              "WhenOpened": "2026-12-19T07:43:59.285Z",
               "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UcDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcDashboard.cs",
+              "RelativeDocumentMoniker": "UserControls\\UcDashboard.cs",
+              "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcDashboard.cs [Design]",
+              "RelativeToolTip": "UserControls\\UcDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T06:58:49.227Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UcDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcDashboard.cs",
+              "RelativeDocumentMoniker": "UserControls\\UcDashboard.cs",
+              "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcDashboard.cs",
+              "RelativeToolTip": "UserControls\\UcDashboard.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:27:12.262Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UcManage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcManage.cs",
+              "RelativeDocumentMoniker": "UserControls\\UcManage.cs",
+              "ToolTip": "C:\\Users\\DF\\source\\repos\\FlowBud\\UserControls\\UcManage.cs [Design]",
+              "RelativeToolTip": "UserControls\\UcManage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:21:56.569Z",
+              "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
             }
           ]

@@ -63,3 +63,5 @@ C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.genruntimecon
 C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\ref\FlowBud.dll
 C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.FormLogin.resources
 C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.FormMain.resources
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.UserControls.UcDashboard.resources
+C:\Users\DF\source\repos\FlowBud\obj\Debug\net10.0-windows\FlowBud.UserControls.UcManage.resources
